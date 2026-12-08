@@ -1,0 +1,19 @@
+spring:
+  cloud:
+    gateway:
+      server:
+        webflux:
+          routes:
+            - id: auth
+              uri: http://localhost:8083
+              predicates: [ Path=/auth/** ]
+            - id: doctor
+              uri: http://localhost:8082
+              predicates: [ Path=/e-doc/** ]
+            - id: patient
+              uri: http://localhost:8081
+              predicates: [ Path=/e-patient/** ]
+            - id: advisor
+              uri: http://localhost:8084
+              predicates: [ Path=/health-xai]
+
