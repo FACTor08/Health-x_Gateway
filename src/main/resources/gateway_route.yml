@@ -16,4 +16,8 @@ spring:
             - id: advisor
               uri: http://localhost:8084
               predicates: [ Path=/health-xai]
+            - id: chat
+              uri: http://localhost:8085
+              predicates: [ Path=/chat]
+
 
